@@ -4,15 +4,15 @@
 
 ---
 
-## Wiki Directory
+## Wiki Directory (5 Pillars · 150 Detailed Features & User Journeys)
 
-| # | Pillar | Primary Objective | Document |
-| :---: | :--- | :--- | :--- |
-| **01** | **Native macOS Studio Recorder** | Own capture on macOS (`AVCaptureSession` + `ScreenCaptureKit` + Continuity Camera) to output zero-sync rough-cut MP4s & linked `.FCPXML`. | [`01-native-macos-studio-recorder.md`](01-Native-macOS-Studio-Recorder) |
-| **02** | **Native NLE Extensions** | Eliminate file export/import via native plugins for Final Cut Pro, DaVinci Resolve, and Adobe Premiere Pro. | [`02-native-nle-extensions.md`](02-Native-NLE-Extensions) |
-| **03** | **Dante Studio Cloud & Remote Producer** | Move up-market to YouTube teams, video agencies, and executive comms with role workflows and Internet WebRTC live directing. | [`03-studio-cloud-and-remote-producer.md`](03-Studio-Cloud-and-Remote-Producer) |
-| **04** | **Audience Retention Feedback Loop** | Overlay YouTube/social retention graphs directly onto scripts & pacing curves to build a personalized delivery moat. | [`04-audience-retention-feedback-loop.md`](04-Audience-Retention-Feedback-Loop) |
-| **05** | **Distribution, Platform Expansion & Monetization** | Compound PLG loops, hardware partnerships, Windows/visionOS expansion, and a clean `Free → Pro → Studio` pricing ladder. | [`05-distribution-platform-expansion-monetization.md`](05-Distribution-Platform-Expansion-and-Monetization) |
+| # | Pillar | Primary Objective | Feature Catalog | Document |
+| :---: | :--- | :--- | :---: | :--- |
+| **01** | **Native macOS Studio Recorder** | Own capture on macOS (`AVCaptureSession` + `ScreenCaptureKit` + Continuity Camera) to output zero-sync rough-cut MP4s & linked `.FCPXML`. | 30 features | [`01-Native-macOS-Studio-Recorder`](01-Native-macOS-Studio-Recorder) |
+| **02** | **Native NLE Extensions** | Eliminate file export/import via native plugins for Final Cut Pro, DaVinci Resolve, and Adobe Premiere Pro. | 30 features | [`02-Native-NLE-Extensions`](02-Native-NLE-Extensions) |
+| **03** | **Dante Studio Cloud & Remote Producer** | Move up-market to YouTube teams, video agencies, and executive comms with role workflows and Internet WebRTC live directing. | 30 features | [`03-Studio-Cloud-and-Remote-Producer`](03-Studio-Cloud-and-Remote-Producer) |
+| **04** | **Audience Retention Feedback Loop** | Overlay YouTube/social retention graphs directly onto scripts & pacing curves to build a personalized delivery moat. | 30 features | [`04-Audience-Retention-Feedback-Loop`](04-Audience-Retention-Feedback-Loop) |
+| **05** | **Distribution, Platform Expansion & Monetization** | Compound PLG loops, hardware partnerships, Windows/visionOS expansion, and a clean `Free → Pro → Studio` pricing ladder. | 30 features | [`05-Distribution-Platform-Expansion-and-Monetization`](05-Distribution-Platform-Expansion-and-Monetization) |
 
 ---
 
