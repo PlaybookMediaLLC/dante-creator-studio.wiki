@@ -112,7 +112,6 @@ sequenceDiagram
 - **Team Seat Expansion:** Average active seats per paid Studio workspace (target `3.5+` seats: 1 Writer + 1 Talent + 1–2 Editors).
 - **Net Dollar Retention (NDR):** Target `> 115%` annually on Studio/Agency tier.
 
-
 ---
 
 ## 7. Deep Feature Catalog — 30 Features for Dante Studio Cloud & Remote Producer

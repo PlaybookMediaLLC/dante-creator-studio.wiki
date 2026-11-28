@@ -114,7 +114,6 @@ The #1 bug in NLE plugins is **off-by-one-frame drift** on drop-frame NTSC frame
 - **Time Saved per 10-Min Video (Self-Reported / Measured Rough Cut Delta):** `45–120 minutes` saved per video.
 - **Retention Lift:** Creators using a native NLE plugin should show `> 2.5×` 90-day retention vs. teleprompter-only users.
 
-
 ---
 
 ## 6. Deep Feature Catalog — 30 Features for Native NLE Extensions
@@ -232,8 +231,8 @@ The #1 bug in NLE plugins is **off-by-one-frame drift** on drop-frame NTSC frame
 - **User Journey:** Editor cuts a 2-minute section out of the middle of a Resolve timeline → clicks **Sync Final Timings to Dante** → YouTube Chapters and Spanish/French `.SRT` files update to match the final edited master!
 
 ### 29. Localhost Security Token & One-Click Bridge Pairing
-- **Description:** Authenticates plugin-to-Dante calls with a locally generated per-install bearer token (auto-read from Application Support / App Group) and displays a live green connection badge with zero manual port setup.
-- **User Journey:** Editor launches Premiere and Dante → plugin auto-detects the local token and shows `● Connected to Dante Studio` immediately while blocking any untrusted browser access.
+- **Description:** Uses the shared App Group container for the bundled Final Cut Pro Workflow Extension, and a one-time 6-digit localhost pairing handshake (persisted inside the plugin's own sandbox storage) for DaVinci Resolve and Adobe Premiere Pro UXP so untrusted browser tabs can never access the bridge.
+- **User Journey:** Editor launches Premiere or Resolve for the first time → enters the 6-digit pairing code shown in Dante Settings → plugin stores its scoped token and shows `● Connected to Dante Studio` automatically on every future launch.
 
 ### 30. Diagnostic Health Check & Self-Updating Plugin Installer
 - **Description:** Built-in Diagnostics view inside Dante Settings → NLE Integrations verifying installed plugin versions, NLE compatibility, Scripting API permissions, and offering 1-click updates whenever Dante updates.

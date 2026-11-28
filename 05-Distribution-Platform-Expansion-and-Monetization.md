@@ -85,7 +85,6 @@ Because Dante ships on **both** the Apple App Store (macOS + iOS/iPadOS Universa
 | **Retention** | Pro annual plan mix & 12-month logo retention | `> 60%` annual mix · `> 75%` 12-mo retention |
 | **Up-Market** | Studio Team Net Dollar Retention (NDR) | `> 115%` |
 
-
 ---
 
 ## 7. Deep Feature Catalog — 30 Features for Distribution, Hardware, Platforms & Monetization
@@ -119,8 +118,8 @@ Because Dante ships on **both** the Apple App Store (macOS + iOS/iPadOS Universa
 - **User Journey:** Creator subscribes to **Dante Pro** via Face ID on their iPhone → opens Dante on their MacBook Pro from the Mac App Store → Pro unlocks automatically with zero second login.
 
 ### 8. Unified Direct DMG + App Store Billing Parity (Stripe/Paddle + Account Sync)
-- **Description:** Bridges web/Direct-DMG subscriptions (Stripe or Paddle Merchant of Record handling global VAT/GST) with App Store entitlements via a unified account/license sync layer.
-- **User Journey:** Creator downloads the notarized `.dmg` directly from `dante.studio`, buys **Pro Annual** via Apple Pay on the web, and signs into their iPhone App Store app—Pro activates everywhere seamlessly.
+- **Description:** Bridges web/Direct-DMG subscriptions (Stripe or Paddle Merchant of Record handling global VAT/GST) with App Store entitlements via a unified account/license sync layer, following Apple App Store Guideline 3.1.3(b) (Multiplatform Services — no external purchase steering inside App Store builds outside approved regional entitlements).
+- **User Journey:** Creator downloads the notarized `.dmg` directly from `studio.dante.app`, buys **Pro Annual** via Apple Pay on the web, and signs into their iPhone App Store app—Pro activates everywhere seamlessly.
 
 ### 9. Interactive "2-Second Rough Cut" In-App Demo Sandbox
 - **Description:** Includes a built-in 25-second sample take (with an intentional stumble + silence) inside the app so first-time users can experience Auto-Rough-Cut `.FCPXML` & `.SRT` export *before* even filming their own script.
@@ -182,9 +181,9 @@ Because Dante ships on **both** the Apple App Store (macOS + iOS/iPadOS Universa
 - **Description:** Expands `dante://` URL schemes (`dante://new`, `dante://batch`, `dante://export-last`) plus native **Apple Shortcuts** (`AppIntents`) and a **Raycast Extension** so power creators automate their studio in one keystroke.
 - **User Journey:** Creator triggers a Raycast command `"Start Shoot Mode"` → macOS turns on Elgato Key Lights via HomeKit, launches OBS, opens Dante with today's script, and starts the `3-2-1` countdown automatically.
 
-### 24. Privacy-First Local Telemetry & Anonymous Funnel Insights (Opt-In)
-- **Description:** Lightweight, GDPR/App Store privacy-compliant anonymous product analytics (strictly opt-in, zero script text or audio ever collected) tracking activation, feature adoption, and crash-free session rates.
-- **User Journey:** Product team sees 72% of Pro users export `.FCPXML` while only 18% use `.EDL` → prioritizes Final Cut & Resolve polish backed by real creator usage data without compromising privacy.
+### 24. Privacy-First Opt-In Anonymous Product Telemetry
+- **Description:** Lightweight, GDPR/App Store privacy-compliant anonymous product analytics (strictly opt-in, zero script text or audio ever collected) tracking activation, feature adoption, and crash-free session rates. Enabling this feature requires updating `PrivacyInfo.xcprivacy`, App Store Privacy Nutrition Labels, and `docs/privacy.html` before shipping.
+- **User Journey:** Product team sees 72% of opted-in Pro users export `.FCPXML` while only 18% use `.EDL` → prioritizes Final Cut & Resolve polish backed by real creator usage data without compromising privacy.
 
 ### 25. Team Volume Licensing & Invoice / PO Billing for Universities & Enterprises
 - **Description:** Self-serve annual team checkout (`5–100+` seats) supporting corporate credit cards, downloadable VAT invoices, and purchase-order onboarding for media schools and corporate comms teams.

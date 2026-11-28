@@ -126,7 +126,6 @@ When creators use **A/B Hook Variants (`#32`)** and tag which hook shipped (or r
 - **Connected Channels Retaining at 6 Months:** Target `> 85%` (personalized historical data creates strong switching cost).
 - **Measurable Creator Outcome:** Track median 30-second intro retention improvement across a creator's first 10 Dante-analyzed videos (`+5–12%` improvement becomes a killer marketing case study!).
 
-
 ---
 
 ## 7. Deep Feature Catalog — 30 Features for Audience Retention & Delivery Intelligence
@@ -243,9 +242,9 @@ When creators use **A/B Hook Variants (`#32`)** and tag which hook shipped (or r
 - **Description:** Keeps `CreatorDeliveryProfile` strictly isolated per YouTube channel/brand so a fast-paced Shorts channel never pollutes the calm pacing rules of a long-form Documentary channel.
 - **User Journey:** Creator switches from their *Daily Tech Shorts* channel to *Long-Form Essays* → personalized linter automatically switches from `172 WPM / 12s hook` to `138 WPM / 28s narrative hook`.
 
-### 29. Zero-Cloud Local-Only Analytics Storage & 1-Click Purge
-- **Description:** Stores all imported retention curves and computed profiles strictly in the user's encrypted local database (with optional personal iCloud sync) and provides a 1-click **Disconnect & Delete All Analytics** button.
-- **User Journey:** Creator audits privacy settings → verifies zero channel telemetry leaves their devices → can revoke YouTube OAuth and wipe cached retention graphs cleanly anytime.
+### 29. Zero-Server Local & Private-iCloud Analytics Storage + 1-Click Purge
+- **Description:** Stores all imported retention curves and computed profiles strictly in the user's local database (with optional private iCloud sync, never on developer servers) and provides a 1-click **Disconnect & Delete All Analytics** button.
+- **User Journey:** Creator audits privacy settings → verifies zero channel telemetry leaves their devices or private iCloud database → can revoke YouTube OAuth and wipe cached retention graphs cleanly anytime.
 
 ### 30. Quarterly "Creator Delivery Wrapped" Benchmark Report
 - **Description:** Generates a visual quarterly summary of total scripts filmed, total hours saved by Auto-Rough-Cut, WPM consistency progress, top-retaining hook, and overall retention growth.

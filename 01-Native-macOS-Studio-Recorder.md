@@ -127,7 +127,6 @@ When the creator clicks **Export Clean Video** right after stopping:
 - **CPU Overhead During 4K30 HEVC + On-Device Whisper:** `< 35%` on M1/M2/M3 MacBook Air (hardware Media Engine offload).
 - **Time From Stop-Recording to Playable Rough-Cut MP4 (5-min take):** `< 15 seconds` on Apple Silicon.
 
-
 ---
 
 ## 8. Deep Feature Catalog — 30 Features for Native macOS Studio Recorder
@@ -213,8 +212,8 @@ When the creator clicks **Export Clean Video** right after stopping:
 - **User Journey:** Creator reviews a finished take → notices an off-script tangent sentence → highlights and strikes through those 14 words → Dante regenerates the clean MP4 with that tangent seamlessly removed.
 
 ### 21. Linked Multi-Track `.FCPXML` Bundle Export (Zero Relinking)
-- **Description:** Exports a self-contained project folder containing the raw `.mov` files and a `.FCPXML` v1.10 referencing exact local `file://` media URLs so NLEs open with zero "Missing Media" dialogs.
-- **User Journey:** Creator double-clicks the exported `.FCPXML` → Final Cut Pro opens immediately with Camera, Screen, Isolated Mic, Clean Cuts, and B-Roll Markers all linked and playable.
+- **Description:** Exports a self-contained project folder (or `.fcpxmld` bundle) to a user-selected folder outside the Mac App Store sandbox container, packaging the raw `.mov` files alongside an `.FCPXML` v1.10 referencing exact local `file://` media URLs so external NLEs open with zero sandbox-permission or "Missing Media" dialogs.
+- **User Journey:** Creator chooses their project drive and double-clicks the exported `.FCPXML` → Final Cut Pro opens immediately with Camera, Screen, Isolated Mic, Clean Cuts, and B-Roll Markers all linked and playable.
 
 ### 22. Native macOS Take Library & Instant Playback Scrubber
 - **Description:** Persists every recorded macOS take grouped under its parent `DanteScript` with thumbnail previews, duration, WPM, retake badges, and instant J/K/L playback scrubbing.
@@ -244,9 +243,9 @@ When the creator clicks **Export Clean Video** right after stopping:
 - **Description:** Applies broadcast EBU R128 loudness normalization and gentle true-peak limiting (`-1 dBTP`) during MP4 export so finished videos never sound quieter than competing YouTube uploads.
 - **User Journey:** Creator toggles **Auto-Master Audio (`-14 LUFS`)** → exports final MP4 → volume matches broadcast YouTube standards without opening Logic Pro or Audition.
 
-### 29. Background On-Device Voice Isolation (macOS Studio Voice Filter)
-- **Description:** Offers an opt-in export pass applying Apple's native Voice Isolation DSP to strip air-conditioner hum, fan noise, and room echo from the recorded vocal track.
-- **User Journey:** Creator films near a loud window AC unit → enables **Voice Isolation** on export → Dante renders crisp, studio-clean dialogue while keeping the original raw track intact.
+### 29. Background On-Device Voice Isolation (Live Parallel Bus & Offline Denoiser)
+- **Description:** Captures Apple's native Voice Isolation (`AVCaptureDevice.PreferredMicrophoneMode.voiceIsolation` / `AUVoiceIO`) onto a parallel processed vocal bus alongside the untouched raw microphone track during recording, and pairs it with an optional offline on-device CoreML/DSP denoiser pass during export to strip AC hum, fan noise, and room echo non-destructively.
+- **User Journey:** Creator films near a loud window AC unit → toggles **Voice Isolation** before recording (or runs the offline denoiser on export) → Dante outputs crisp, studio-clean dialogue while keeping the original raw track intact.
 
 ### 30. Instant Drag-Out Media Chip to Any App (Finder, Slack, YouTube, NLE)
 - **Description:** Displays a draggable file chip (`NSItemProvider`) right inside `StudioTakeSummaryView` once a clean MP4 or `.FCPXML` finishes rendering so creators can drag it straight into Chrome, Slack, or Final Cut Pro.
